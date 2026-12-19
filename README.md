@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm KimberlyCMoon235 🏔️
 
-<!--
-**KimberlyCMoon235/KimberlyCMoon235** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Weekend hacker.
 
-Here are some ideas to get you started:
+**Things I'm into:** automation and side projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** HTML & CSS, JavaScript, Go & Docker, Perl, Ruby, Python & Django, C#
+
+**Quick intro:** Programmer · Kotlin & Android.
+
+**Beyond code:** Loves indie games. Happiest with a coffee and a blank page.
+
+**Spoken languages:** Native Arabic, conversational Vietnamese
+
+**Right now:** Around Valencia; Exploring testing.
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
